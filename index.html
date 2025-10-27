@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <link rel="icon" type="image/png" href="assets/logo.jpg">
+
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Saira:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid py-2 d-none d-md-flex bg-primary">
+        <div class="container">
+            <div class="d-flex justify-content-between topbar">
+                <div class="top-info">
+                    <small class="me-3 text-white"><a href="https://goo.gl/maps/Zd4BCynmTb98ivUJ6" target="_blank"><i
+                                class="fas fa-map-marker-alt me-2 text-white"></i></a>Gurgaon, India</small>
+                    <small class="me-3 text-white"><a href="mailto:info@svssatcom.com"><i
+                                class="fas fa-envelope me-2 text-white"></i></a>info@svssatcom.com</small>
+                </div>
+                <div class="top-link">
+                    <a href="#" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i
+                            class="fab fa-facebook-f text-primary"></i></a>
+                    <a href="#" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i
+                            class="fab fa-twitter text-primary"></i></a>
+                    <a href="#" class="bg-light nav-fill btn btn-sm-square rounded-circle"><i
+                            class="fab fa-instagram text-primary"></i></a>
+                    <a href="#" class="bg-light nav-fill btn btn-sm-square rounded-circle me-0"><i
+                            class="fab fa-linkedin-in text-primary"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid">
+        <div class="container">
+            <nav class="navbar navbar-dark navbar-expand-lg py-0">
+                <a href="index.html" class="navbar-brand">
+                    <img src="assets/logo.jpg" alt="svs-group Logo" class="img-fluid" style="height:70px;">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <style>
+                    /* Logo ke baad extra space */
+                    .navbar-brand {
+                        margin-right: 50px;
+                        /* yahan se gap adjust kar sakte ho */
+                    }
+
+                    /* Navbar Links */
+                    .navbar-nav .nav-link {
+                        font-size: 16px;
+                        font-weight: 600;
+                        text-transform: uppercase;
+                        letter-spacing: 0.5px;
+                        padding: 8px 15px;
+                        transition: all 0.3s ease;
+                        position: relative;
+                    }
+
+                    /* Hover underline animation */
+                    .navbar-nav .nav-link::after {
+                        content: '';
+                        position: absolute;
+                        width: 0%;
+                        height: 2px;
+                        bottom: 0;
+                        left: 50%;
+                        background-color: #ff6600;
+                        /* apna theme color */
+                        transition: all 0.3s ease;
+                        transform: translateX(-50%);
+                    }
+
+                    .navbar-nav .nav-link:hover::after {
+                        width: 60%;
+                    }
+
+                    /* Hover pe text color change */
+                    .navbar-nav .nav-link:hover {
+                        color: #ff6600 !important;
+                    }
+                </style>
+
+                <div class="collapse navbar-collapse justify-content-end" id="navbarCollapse">
+                    <ul class="navbar-nav d-flex align-items-center gap-4">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="group.html" class="nav-link">Group</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="structure.html" class="nav-link">Structure</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="gallery.html" class="nav-link">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+    <div class="container-fluid px-0">
+        <div id="carouselId" class="carousel slide" data-bs-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-bs-target="#carouselId" data-bs-slide-to="0" class="active" aria-current="true"
+                    aria-label="First slide"></li>
+                <li data-bs-target="#carouselId" data-bs-slide-to="1" aria-label="Second slide"></li>
+            </ol>
+            <div class="carousel-inner" role="listbox">
+                <div class="carousel-item active">
+                    <img src="assets/courosel1.png" class="img-fluid" alt="First slide">
+                    <div class="carousel-caption">
+                        <div class="container carousel-content">
+                            <!-- <h6 class="text-primary h4 animated fadeInUp">Leading Global Group</h6> -->
+                            <h1 class="text-white display-1 mb-4 animated fadeInRight">Innovative Solutions Across
+                            </h1>
+                            <p class="mb-4 text-white fs-5 animated fadeInDown">SVS Group <span
+                                    style="color:#ED7922; font-weight:bold;">-Since 2015</span> delivering excellence worldwide in <span 
+                                    style="color:#ED7922; font-weight:bold;"></span>Satellite communication,Technology,Media
+                                    ,Hospitality
+                                Education,and Finance</p>
+                            <a href="group.html" class="me-2"><button type="button"
+                                    class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn1 text-white animated fadeInLeft">Read
+                                    More</button></a>
+                            <a href="contact.html" class="ms-2"><button type="button"
+                                    class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn2 animated fadeInRight mt-2">Contact
+                                    Us</button></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/courosel2.png" class="img-fluid" alt="Second slide">
+                    <div class="carousel-caption">
+                        <div class="container carousel-content">
+                            <!-- <h6 class="text-primary h4 animated fadeInUp">Excellence in Every Venture</h6> -->
+                            <h1 class="text-white display-1 mb-4 animated fadeInLeft">Global Services You Can Trust</h1>
+                            <p class="mb-4 text-white fs-5 animated fadeInDown">From satellite communications to
+                                education and hospitality, <span style="color:#ED7922; font-weight:bold;">SVS
+                                    GROUP</span> leverages over 9+ 
+                                    years of expertise to deliver innovative solutions and
+                                exceptional service to clients worldwide.</p>
+                            <a href="group.html" class="me-2"><button type="button"
+                                    class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn1 animated text-white fadeInLeft">Read
+                                    More</button></a>
+                            <a href="contact.html" class="ms-2"><button type="button"
+                                    class="px-4 py-sm-3 px-sm-5 btn btn-primary rounded-pill carousel-content-btn2 animated fadeInRight mt-2">Contact
+                                    Us</button></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Carousel End -->
+
+
+    <!-- About Start -->
+    <div class="container-fluid py-5 my-5">
+        <div class="container pt-5">
+            <div class="row g-5">
+                <div class="col-lg-5 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".3s">
+                    <div class="h-100 position-relative">
+                        <img src="assets/about1.png" class="img-fluid w-75 rounded" alt="" style="margin-bottom: 25%;">
+                        <div class="position-absolute w-75" style="top: 25%; left: 25%;">
+                            <img src="assets/about2.png" class="img-fluid w-100 rounded" alt="">
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7 col-md-6 col-sm-12 wow fadeIn" data-wow-delay=".5s">
+                    <h5 class="text-primary">About Us</h5>
+                    <h1 class="mb-4">Welcome to SVS GROUP</h1>
+                    <p><span style="color:#ED7922; font-weight:bold;">Founded in 2015 by HARDEEP SINGH</span>, SVS GROUP
+                        has evolved from its humble beginnings in <span
+                            style="color:#ED7922; font-weight:bold;">Gurugram, Haryana (India)</span> into a globally
+                        recognized conglomerate. Initially established as <span
+                            style="color:#ED7922; font-weight:bold;">SVS SATELLITE COMMUNICATIONS</span>, the group has
+                        now diversified into multiple industries while maintaining its core values of innovation,
+                        reliability, and excellence.</p>
+
+                    <p>Over the past few years, <span style="color:#ED7922; font-weight:bold;">SVS GROUP</span> has
+                        successfully expanded its operations across <span
+                            style="color:#ED7922; font-weight:bold;">satellite communications</span>, <span
+                            style="color:#ED7922; font-weight:bold;">advanced technology services</span>, <span
+                            style="color:#ED7922; font-weight:bold;">media production</span>, <span
+                            style="color:#ED7922; font-weight:bold;">hospitality and resorts</span>, <span
+                            style="color:#ED7922; font-weight:bold;">education</span>, <span
+                            style="color:#ED7922; font-weight:bold;">spiritual initiatives</span>, and <span
+                            style="color:#ED7922; font-weight:bold;">financial advisory</span>. Each company under the
+                        SVS umbrella is driven by a passion for excellence, offering top-quality services and solutions
+                        tailored to meet global standards.</p>
+
+                    <p>With a focus on innovation, sustainability, and customer satisfaction, <span
+                            style="color:#ED7922; font-weight:bold;">SVS GROUP</span> leverages a lean management
+                        approach to efficiently execute projects while nurturing talent and promoting growth. Our
+                        commitment to integrity, technological advancement, and social responsibility makes us a trusted
+                        partner across industries worldwide.</p>
+
+                    <a href="about.html" class="btn btn-secondary rounded-pill px-5 py-3 text-white">More Details</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- About End -->
+    <div class="container-fluid blog py-5 my-5">
+        <div class="container py-5">
+            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+                <h5 class="text-primary">SVS GROUP</h5>
+                <p>Stay connected with the latest developments across our companies worldwide.</p>
+            </div>
+            <div class="row g-5 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay=".3s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Indian Satellite.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS SATELLITE COMMUNICATIONS">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS SATELLITE COMMUNICATIONS Pvt. Ltd.</h5>
+                            <span class="text-secondary d-block mb-2">Gurgaon, India</span>
+                            <p class="mb-3">Leading satellite communication solutions provider based in India, serving  
+                                clients across global markets.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.svssatcom.com" target="_blank">www.svssatcom.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@svssatcom.com">info@svssatcom.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-244-088-189</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.svssatcom.com/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay=".5s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Dubai Satellite.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS SATELLITE COMMUNICATIONS L.L.C.">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS SATELLITE COMMUNICATIONS L.L.C.</h5>
+                            <span class="text-secondary d-block mb-2">Dubai, UAE</span>
+                            <p class="mb-3">Our Dubai office manages international projects and provides cutting-edge
+                                satellite communication services.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="https://www.svs-uae.com/" target="_blank">www.svs-uae.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:Hardeep@svs-uae.com">Hardeep@svs-uae.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+971-555-561-883</p>
+                            </div>
+                            <div class="mt-auto"><a href="https://www.svs-uae.com/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Card 3 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay=".7s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Singapore satellite.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS TECHNOLOGIES Pte. Ltd.">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS TECHNOLOGIES Pte. Ltd.</h5>
+                            <span class="text-secondary d-block mb-2">Singapore</span>
+                            <p class="mb-3">Providing advanced technology solutions and services, serving clients across
+                                Asia and globally.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://svstech.sg/" target="_blank">www.svstech.sg</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@svstech.sg">info@svstech.sg</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+65-984-887-06</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://svstech.sg/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay=".7s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Satcom Delhi.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS TECHNOLOGIES Pte. Ltd.">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS SatCom Technologies Pvt.Ltd.</h5>
+                            <span class="text-secondary d-block mb-2">Delhi</span>
+                            <p class="mb-3">SVS Technologies started with the vision to deliver the best in class 
+                                       professional services and on-time service delivery.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://svstech.in/" target="_blank">svstech.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="Hardeepdangi@gmail.com">Hardeepdangi@gmail.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-999-990-1441</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://svstech.in/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="1.1s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Creation Updated.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS CREATIONS">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS CREATIONS</h5>
+                            <span class="text-secondary d-block mb-2">Gurgaon, India</span>
+                            <p class="mb-3">Creative media production house delivering innovative content and digital
+                                solutions globally.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.svscreations.com" target="_blank">www.svscreations.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@svscreations.com">info@svscreations.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-888-295-3303</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.svscreations.com/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="1.3s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/SVS Law Firm.png" class="img-fluid w-100 rounded-top" alt="SVS LAW FIRM">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS LAW FIRM</h5>
+                            <span class="text-secondary d-block mb-2">Gurgaon, India</span>
+                            <p class="mb-3">Professional legal services providing expert guidance and support to clients
+                                across India.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.svslaw.in" target="_blank">www.svslaw.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@svslaw.com">info@svslaw.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-999-990-1441</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.svslaw.in/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="1.5s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Resort updated.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS RECREATIONAL RESORTS & HOTELS">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS RECREATIONAL RESORTS & HOTELS</h5>
+                            <span class="text-secondary d-block mb-2">Chamba, Uttarakhand</span>
+                            <p class="mb-3">Offering premium hospitality and leisure experiences amidst the serene
+                                beauty of Uttarakhand.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.svsresorts.com" target="_blank">www.svsresorts.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@svshotels.com">info@svshotels.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-859-544-0033</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.svsresorts.com/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="1.7s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/SVS Investment.png" class="img-fluid w-100 rounded-top"
+                            alt="SVS INVESTMENTS & FINANCE ADVISORS">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS INVESTMENTS & FINANCE ADVISORS</h5>
+                            <span class="text-secondary d-block mb-2">Gurgaon, India</span>
+                            <p class="mb-3">Providing expert financial guidance and investment solutions to help clients
+                                achieve their goals.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.svsgroup.com" target="_blank"><www class="svsgroup"></www>svsgroup.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:Hardeepdangi@gmail.com">Hardeepdangi@gmail.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-999-990-1441
+
+</p>
+                            </div>
+                            <div class="mt-auto"><a href="" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 9 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="2.1s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Next gen.png" class="img-fluid w-100 rounded-top"
+                            alt="Svs Next GEN">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">SVS-NEXTGEN TECHINCAL SERVICES</h5>
+                            <span class="text-secondary d-block mb-2">Dubai-UAE</span>
+                            <p class="mb-3">At SVS NEXT-GEN, we started with a simple idea — to make home care easier, safer, 
+                                and more reliable. </p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="https://svsnextgen.com/" target="_blank">svsnextgen.com</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:svsnextgen@gmail.com"></a>svsnextgen@gmail.com</p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+971-559-339-600</p>
+                            </div>
+                            <div class="mt-auto"><a href="" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 10 -->
+                 <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="1.9s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/Aashram Updated.png" class="img-fluid w-100 rounded-top"
+                            alt="SANT KANTA AASHRAM">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">KANTA SANT RAM AASHRAM
+</h5>
+                            <span class="text-secondary d-block mb-2">Haridwar, Uttarakhand</span>
+                            <p class="mb-3">Providing spiritual guidance and community services in a serene and peaceful
+                                environment.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.aashram.in" target="_blank">www.aashram.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@aashram.in">info@aashram.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-817-846-1647</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.aashram.in/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 11 -->
+                <div class="col-lg-6 col-xl-6 wow fadeIn" data-wow-delay="2.1s">
+                    <div class="blog-item position-relative bg-light rounded shadow-sm h-100 d-flex flex-column">
+                        <img src="assets/School Updated.png" class="img-fluid w-100 rounded-top"
+                            alt="DAYANAND MEMORIAL SCHOOL">
+                        <div
+                            class="blog-content text-center position-relative px-3 py-4 d-flex flex-column flex-grow-1">
+                            <h5 class="fw-bold">DAYANAND MEMORIAL SCHOOL</h5>
+                            <span class="text-secondary d-block mb-2">Rohtak, Haryana</span>
+                            <p class="mb-3">Providing quality education and holistic development to students in a
+                                nurturing environment.</p>
+                            <div class="text-start small mb-3">
+                                <p class="mb-1"><i class="fa-solid fa-globe me-2 text-primary"></i><a
+                                        href="http://www.dmschool.co.in" target="_blank">www.dmschool.co.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-envelope me-2 text-primary"></i><a
+                                        href="mailto:info@dmschool.org.in">info@dmschool.org.in</a></p>
+                                <p class="mb-1"><i class="fa-solid fa-phone me-2 text-primary"></i>+91-124-408-8189</p>
+                            </div>
+                            <div class="mt-auto"><a href="http://www.dmschool.co.in/" target="_blank"
+                                    class="btn btn-primary">View More</a></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+               
+
+
+    <div class="text-center mx-auto pb-5 wow fadeIn pt-5" data-wow-delay=".3s" style="max-width: 600px;">
+        <a href="group.html" class="btn btn-secondary rounded-pill px-5 py-3 text-white">Exlpore our all Groups</a>
+    </div>
+    </div>
+    </div>
+
+
+
+
+
+    <!-- Testimonial Start -->
+    <div class="container-fluid testimonial py-5 mb-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+                <h5 class="text-primary">Our Testimonial</h5>
+                <h1>Our Clients Saying!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeIn" data-wow-delay=".5s">
+
+                <div class="testimonial-item border p-4">
+                    <div class="d-flex align-items-center">
+                        <div class="">
+                            <img src="img/testimonial-1.jpg" alt="">
+                        </div>
+                        <div class="ms-4">
+                            <h4 class="text-secondary">Hardeep Singh</h4>
+                            <p class="m-0 pb-3">Managing Director, SVS GROUP</p>
+                            <div class="d-flex pe-5">
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-top mt-4 pt-3">
+                        <p class="mb-0">SVS GROUP provides excellent services across multiple industries. Their
+                            dedication to quality and client satisfaction is always evident in every project they
+                            handle.</p>
+                    </div>
+                </div>
+
+                <div class="testimonial-item border p-4">
+                    <div class="d-flex align-items-center">
+                        <div class="">
+                            <img src="img/testimonial-2.jpg" alt="">
+                        </div>
+                        <div class="ms-4">
+                            <h4 class="text-secondary">Jaipal Singh</h4>
+                            <p class="m-0 pb-3">Director, SVS CREATIONS</p>
+                            <div class="d-flex pe-5">
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-top mt-4 pt-3">
+                        <p class="mb-0">SVS CREATIONS has transformed the way we approach media production. Their
+                            creativity and attention to detail consistently exceed our expectations in every project.
+                        </p>
+                    </div>
+                </div>
+
+               
+
+                <div class="testimonial-item border p-4">
+                    <div class="d-flex align-items-center">
+                        <div class="">
+                            <img src="img/testimonial-4.jpg" alt="">
+                        </div>
+                        <div class="ms-4">
+                            <h4 class="text-secondary">Hardeep Singh</h4>
+                            <p class="m-0 pb-3">Managing Director, SVS HOTELS & RESORTS</p>
+                            <div class="d-flex pe-5">
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                                <i class="fas fa-star me-1 text-primary"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="border-top mt-4 pt-3">
+                        <p class="mb-0">The hospitality experience at SVS Resorts & Hotels is excellent. Their
+                            commitment to guest satisfaction and attention to every detail is remarkable.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Testimonial End -->
+
+
+    <!-- Contact Start -->
+   <div class="container-fluid py-5 mb-5">
+        <div class="container">
+            <div class="text-center mx-auto pb-5 wow fadeIn" data-wow-delay=".3s" style="max-width: 600px;">
+                <h5 class="text-primary">Get In Touch</h5>
+                <h1 class="mb-3">Contact for any query</h1>
+                <p class="mb-2">Reach out to us for any questions or business inquiries. Our team at SVS SATELLITE
+                    COMMUNICATIONS Pvt. Ltd. is always ready to assist you.</p>
+            </div>
+            <div class="contact-detail position-relative p-2">
+                <div class="row g-5 mb-5 justify-content-center">
+                    <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".3s">
+                        <div class="d-flex bg-light p-3 rounded">
+                            <div class="flex-shrink-0 btn-square bg-secondary rounded-circle"
+                                style="width: 64px; height: 64px;">
+                                <i class="fas fa-map-marker-alt text-white"></i>
+                            </div>
+                            <div class="ms-3">
+                                <h4 class="text-primary">Address</h4>
+                                <a href="https://goo.gl/maps/Zd4BCynmTb98ivUJ6" target="_blank" class="h5">Gurgaon,
+                                    India</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".5s">
+                        <div class="d-flex bg-light p-3 rounded">
+                            <div class="flex-shrink-0 btn-square bg-secondary rounded-circle"
+                                style="width: 64px; height: 64px;">
+                                <i class="fa fa-phone text-white"></i>
+                            </div>
+                            <div class="ms-3">
+                                <h4 class="text-primary">Call Us</h4>
+                                <a class="h5" href="tel:+1244088189">124-408-8189</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4 col-lg-6 wow fadeIn" data-wow-delay=".7s">
+                        <div class="d-flex bg-light p-3 rounded">
+                            <div class="flex-shrink-0 btn-square bg-secondary rounded-circle"
+                                style="width: 64px; height: 64px;">
+                                <i class="fa fa-envelope text-white"></i>
+                            </div>
+                            <div class="ms-3">
+                                <h4 class="text-primary">Email Us</h4>
+                                <a class="h5" href="mailto:info@svssatcom.com">info@svssatcom.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row g-5">
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay=".3s">
+                        <div class="p-1 h-100 rounded contact-map">
+                            <iframe class="rounded w-100 h-100"
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3025.4710403339755!2d77.0275!3d28.4595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d1ef9c0f0b9ff%3A0x123456789abcdef!2sSVS%20Satellite%20Communications%2C%20Gurgaon!5e0!3m2!1sen!2sin!4v1686493221834!5m2!1sen!2sin"
+                                style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 wow fadeIn" data-wow-delay=".5s" style="box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15)">
+                        <div class="p-2 rounded contact-form">
+                            <div class="mb-4">
+                                <input type="text" class="form-control border-0 py-3" placeholder="Your Name">
+                            </div>
+                            <div class="mb-4">
+                                <input type="email" class="form-control border-0 py-3" placeholder="Your Email">
+                            </div>
+                            <div class="mb-4">
+                                <input type="text" class="form-control border-0 py-3" placeholder="Project">
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="w-100 form-control border-0 py-3" rows="6" cols="10"
+                                    placeholder="Message"></textarea>
+                            </div>
+                            <div class="text-start">
+                                <button class="btn bg-primary text-white py-3 px-5" type="button">Send Message</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid footer wow fadeIn" data-wow-delay=".3s">
+        <div class="container pt-5 pb-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <a href="index.html" class="navbar-brand">
+                        <img src="assets/logo.jpg" alt="svs-group Logo" class="img-fluid" style="height:70px;">
+                    </a>
+
+                    <p class="mt-4">Welcome to <span style="color:#ED7922; font-weight:bold;">SVS GROUP</span>, a global
+                        leader in satellite communications, technology, media production, hospitality, education, and
+                        finance. Founded in 2015 by <span style="color:#ED7922; font-weight:bold;">Hardeep Singh</span>,
+                        we deliver innovative solutions and exceptional services across industries.</p>
+                    <div class="d-flex svs-group-link">
+                        <a href="" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i
+                                class="fab fa-facebook-f text-primary"></i></a>
+                        <a href="" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i
+                                class="fab fa-twitter text-primary"></i></a>
+                        <a href="" class="btn-light nav-fill btn btn-square rounded-circle me-2"><i
+                                class="fab fa-instagram text-primary"></i></a>
+                        <a href="" class="btn-light nav-fill btn btn-square rounded-circle me-0"><i
+                                class="fab fa-linkedin-in text-primary"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-1 col-md-6">
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <a href="#" class="h3 text-secondary">Quick Links</a>
+                    <div class="mt-4 d-flex flex-column short-link">
+                        <a href="index.html" class="mb-2 "><i
+                                class="fas fa-angle-right text-secondary me-2"></i>Home</a>
+                        <a href="about.html" class="mb-2 "><i class="fas fa-angle-right text-secondary me-2"></i>About
+                            Us</a>
+                        <a href="group.html" class="mb-2 "><i
+                                class="fas fa-angle-right text-secondary me-2"></i>Group</a>
+                        <a href="structure.html" class="mb-2 "><i
+                                class="fas fa-angle-right text-secondary me-2"></i>Structure</a>
+                        <a href="gallery.html" class="mb-2 "><i
+                                class="fas fa-angle-right text-secondary me-2"></i>Gallery</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <a href="" class="h3 text-secondary">Contact Us</a>
+
+                    <div class=" mt-4 d-flex flex-column contact-link">
+                        <a href="https://goo.gl/maps/Zd4BCynmTb98ivUJ6" target="_blank"
+                            class="pb-3 border-bottom border-primary"><i
+                                class="fas fa-map-marker-alt text-secondary me-2"></i>Gurgaon, India</a>
+                        <a href="tel:+1244088189" class="py-3 border-bottom border-primary"><i
+                                class="fas fa-phone-alt text-secondary me-2"></i>124-408-8189</a>
+                        <a href="mailto:info@svssatcom.com" class="py-3 border-bottom border-primary"><i
+                                class="fas fa-envelope text-secondary me-2"></i>info@svssatcom.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer End -->
+
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
